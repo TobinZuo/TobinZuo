@@ -4,7 +4,7 @@
 
 Building agent tooling & multimodal video systems. Reading specs, source code, and papers closely — and writing engineering breakdowns with architecture diagrams and clear boundaries.
 
-[X (@Tobin2027)](https://x.com/Tobin2027) · 知乎：千里徐行 · 小红书：西瓜AI学习🍉 (`6280733050`)
+[X (@Tobin2027)](https://x.com/Tobin2027) · [知乎：千里徐行](https://www.zhihu.com/people/tobin-66) · 小红书：西瓜AI学习🍉 (`6280733050`)
 
 ---
 
